@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travello Hero Section</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Volkhov:wght@700&display=swap" rel="stylesheet">
+  <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .volkhov {
+            font-family: 'Volkhov', serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="flex items-center justify-between px-8 py-6">
+    <div class="text-2xl font-bold text-black">Travello</div>
+    <nav class="hidden md:flex space-x-6 text-sm text-gray-700 font-medium">
+      <a href="#">Destinations</a>
+      <a href="#">Hotels</a>
+      <a href="#">Flights</a>
+      <a href="#">Bookings</a>
+    </nav>
+    <div class="flex items-center space-x-4 text-sm">
+      <a href="#" class="text-gray-700">Login</a>
+      <a href="#" class="border border-black px-4 py-2 rounded hover:bg-black hover:text-white transition">Sign up</a>
+      <select class="bg-transparent">
+        <option>EN</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="flex flex-col-reverse md:flex-row items-center px-8 md:px-16 py-10 bg-[#FFF8F3]">
+    
+    <!-- Left content -->
+    <div class="md:w-1/2 space-y-6 text-center md:text-left">
+      <p class="text-sm text-orange-600 font-semibold uppercase">Best destinations around the world</p>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+        Travel, <span class="text-4xl md:text-5xl font-extrabold leading-tight underline decoration-orange-500">enjoy</span><br />
+        and live a new<br />
+        and full life
+      </h1>
+      <p class="text-gray-500 max-w-md">
+        Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.
+      </p>
+      <div class="flex items-center justify-center md:justify-start space-x-4 pt-4">
+        <a href="#" class="bg-yellow-400 hover:bg-yellow-500 px-6 py-3 rounded font-medium text-white">Find out more</a>
+        <button class="flex items-center space-x-2 text-red-500 font-semibold">
+          <div class="w-10 h-10 rounded-full border border-red-500 flex items-center justify-center">
+            ▶
+          </div>
+          <span>Play Demo</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Right image -->
+    <div class="md:w-1/2 mb-10 md:mb-0">
+      <img src="images/girl.png" alt="Girl traveling" class="w-full max-w-md mx-auto md:mx-0" />
+    </div>
+
+  </section>
+
+
+
+  <!-- BEST SERVICES SECTION -->
+<section class="py-16 bg-white text-center">
+  <p class="text-sm text-gray-400 uppercase tracking-wide">Category</p>
+  <h2 class="text-3xl md:text-4xl volkhov font-bold text-gray-800">We Offer Best Services</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6 md:px-16">
+
+    <!-- Service 1 -->
+    <div class="flex flex-col items-center space-y-4">
+      <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="Weather" class="w-12 h-12">
+      <h3 class="font-semibold text-lg text-gray-800">Calculated Weather</h3>
+      <p class="text-sm text-gray-500">Built Wicket longer admire do barton vanity itself do in it.</p>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="flex flex-col items-center space-y-4 p-6 rounded-xl bg-white shadow-md">
+      <img src="https://cdn-icons-png.flaticon.com/512/681/681392.png" alt="Flights" class="w-12 h-12">
+      <h3 class="font-semibold text-lg text-gray-800">Best Flights</h3>
+      <p class="text-sm text-gray-500">Engrossed listening. Park gate sell they west hard for the.</p>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="flex flex-col items-center space-y-4">
+      <img src="https://cdn-icons-png.flaticon.com/512/69/69524.png" alt="Events" class="w-12 h-12">
+      <h3 class="font-semibold text-lg text-gray-800">Local Events</h3>
+      <p class="text-sm text-gray-500">Barton vanity itself do in it. Preferred to men it engrossed listening.</p>
+    </div>
+
+    <!-- Service 4 -->
+    <div class="flex flex-col items-center space-y-4">
+      <img src="https://cdn-icons-png.flaticon.com/512/565/565340.png" alt="Customization" class="w-12 h-12">
+      <h3 class="font-semibold text-lg text-gray-800">Customization</h3>
+      <p class="text-sm text-gray-500">We deliver outsourced aviation services for military customers.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TOP DESTINATIONS SECTION -->
+<section class="py-16 bg-white text-center">
+  <p class="text-sm text-gray-400 uppercase tracking-wide">Category</p>
+  
+  <h2 class="text-3xl md:text-4xl volkhov font-bold text-gray-800">Top Destinations</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6 md:px-16">
+
+    <!-- Destination 1 -->
+    <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+      <img src="images/dest1.png" alt="Rome" class="w-full h-60 object-cover">
+      <div class="p-6 text-left">
+        <h3 class="font-semibold text-lg text-gray-800">Rome, Italy</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500 mt-2">
+          <span>✈ 10 Days Trip</span>
+          <span>$5.42k</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Destination 2 -->
+    <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+      <img src="images/dest2.jpg" alt="London" class="w-full h-60 object-cover">
+      <div class="p-6 text-left">
+        <h3 class="font-semibold text-lg text-gray-800">London, UK</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500 mt-2">
+          <span>✈ 12 Days Trip</span>
+          <span>$4.2k</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Destination 3 -->
+    <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+      <img src="images/dest3.png" alt="Europe" class="w-full h-60 object-cover">
+      <div class="p-6 text-left">
+        <h3 class="font-semibold text-lg text-gray-800">Full Europe</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500 mt-2">
+          <span>✈ 28 Days Trip</span>
+          <span>$15k</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Easy Steps Section - Uniform Cards -->
+<section class="bg-gray-50 py-16">
+    <div class="container mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 mb-10 lg:mb-0">
+                <h3 class="text-blue-600 font-semibold">Easy and Fast</h3>
+                <h2 class="text-3xl volkhov font-bold text-gray-800 mb-8">Book your next trip<br>in 3 easy steps</h2>
+                
+                <div class="space-y-6">
+                    <!-- Step 1 - Uniform Style -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-start">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center mr-4" style="background-color: #F0BB1F;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Choose Destination</h4>
+                            <p class="text-gray-600 text-sm">Select your perfect travel destination</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 - Same Style -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-start">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center mr-4" style="background-color: #F15A2B;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Make Payment</h4>
+                            <p class="text-gray-600 text-sm">Secure payment with multiple options</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 - Same Style -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-start">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center mr-4" style="background-color: #006380;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Reach Airport</h4>
+                            <p class="text-gray-600 text-sm">On selected date start your journey</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trip Card (Compact) -->
+            <div class="lg:w-1/2 lg:pl-8 mt-8 lg:mt-0">
+                <div class="bg-white p-5 rounded-xl shadow-lg max-w-xs">
+                    <img src="images/book.jpg" 
+                         alt="Trip" 
+                         class="w-full h-40 object-cover rounded-lg mb-3">
+                    <h3 class="font-bold text-lg mb-2">Trip To Greece</h3>
+                    <p class="text-gray-600 text-sm mb-3">14-29 June | by Robbin joseph</p>
+                    <div class="flex space-x-3">
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-xs">LEISURE</span>
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-xs">VACATION</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Testimonials Section with Narrower Card -->
+<section class="container mx-auto px-6 py-16">
+    <div class="flex flex-col lg:flex-row items-start">
+        <!-- Left Side - Title -->
+        <div class="lg:w-2/5 mb-8 lg:mb-0 lg:pr-10">
+            <h3 class="text-blue-600 font-semibold uppercase">TESTIMONIALS</h3>
+            <h2 class="text-3xl font-bold text-gray-800 mt-2">What People Say<br>About Us.</h2>
+        </div>
+
+        <!-- Right Side - Testimonial Card with Circle Image -->
+        <div class="lg:w-3/5 relative">
+            <div class="bg-white rounded-xl shadow-lg p-8 relative max-w-lg"> <!-- Reduced width -->
+                <!-- Circle with Profile Image at the edge -->
+                <div class="absolute -right-4 -top-4 w-20 h-20 rounded-full border-4 border-white bg-blue-100 overflow-hidden shadow-lg">
+                    <img src="images/profil.png" 
+                         alt="Profile" 
+                         class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Testimonial Content -->
+                <div class="pr-6">
+                    <p class="text-gray-700 italic mb-6">
+                        "On the Windows talking pointed posture yet its express parties use. 
+                        Sure last upon he some as knew next. Of believed or diverted no."
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-between">
+                        <div class="mb-4 sm:mb-0">
+                            <h4 class="font-bold">Mike Taylor</h4>
+                            <p class="text-gray-600">Lohong, Pakistan</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Chris Thomas</h4>
+                            <p class="text-gray-600">CEO of Red Button</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Partner Logos -->
+    <div class="flex justify-center space-x-8 mt-16">
+        <img src="images/part1.png" alt="Jetstar" class="h-8 opacity-70 hover:opacity-100">
+        <img src="images/part2.png" alt="Expedia" class="h-8 opacity-70 hover:opacity-100">
+        <img src="images/part3.png" alt="QANTAS" class="h-8 opacity-70 hover:opacity-100">
+        <img src="images/part4.png" alt="Alitalia" class="h-8 opacity-70 hover:opacity-100">
+        <img src="images/part5.png" alt="Alitalia" class="h-8 opacity-70 hover:opacity-100">
+
+    </div>
+</section>
+
+<!-- Subscribe Section with Adjusted Image Opacity -->
+<section class="relative py-16 bg-aqua-800">
+    <!-- Background Image with Reduced Opacity -->
+    <div class="absolute inset-0 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" 
+             alt="Background" 
+             class="w-full h-full object-cover opacity-20"> <!-- Opacity reduced from 20 to 10 -->
+    </div>
+    
+    <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg p-8 relative">
+            <!-- Telegram Icon -->
+            <div class="absolute right-0 top-0 transform translate-x-1/2 -translate-y-1/2 bg-indigo-800 p-2 rounded-full">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+                    <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.14-.26.26-.51.26l.213-3.053 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"/>
+                </svg>
+            </div>
+            
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">
+                Subscribe to get information, latest news and other<br>
+                interesting offers about Jadoo
+            </h2>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <!-- Email Input with Icon -->
+                <div class="relative flex-grow">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                        </svg>
+                    </div>
+                    <input type="email" 
+                           placeholder="Your email" 
+                           class="pl-10 w-full px-4 py-3 rounded-md text-gray-800 focus:outline-none border border-gray-300">
+                </div>
+                <button class="bg-yellow-500 text-white px-6 py-3 rounded-md hover:bg-yellow-600 whitespace-nowrap">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer with App Store Buttons -->
+<footer class="bg-white py-12">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+            <!-- Column 1: Logo and description -->
+            <div class="col-span-2 md:col-span-1">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Travello</h3>
+                <p class="text-gray-600 mb-4">
+                    Book your trip in minute, get full Control for much longer.
+                </p>
+            </div>
+            
+            <!-- Column 2: Company links -->
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">Company</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">About</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Careers</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Mobile</a></li>
+                </ul>
+            </div>
+            
+            <!-- Column 3: Contact links -->
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">Contact</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Help/FAQ</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Press</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Affiliates</a></li>
+                </ul>
+            </div>
+            
+            <!-- Column 4: More links -->
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">More</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Airlinefees</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Airline</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-blue-600">Low fare tips</a></li>
+                </ul>
+            </div>
+            
+            <!-- Column 5: Social Media + App Stores -->
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">Follow Us</h4>
+                <div class="flex space-x-4 mb-4">
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                </div>
+                <a href="#" class="text-gray-600 hover:text-blue-600 inline-block mb-3">Discover our app</a>
+                <div class="flex space-x-2">
+                    <a href="#" class="block">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/1200px-Google_Play_Store_badge_EN.svg.png" alt="Google Play" class="h-10">
+                    </a>
+                    <a href="#" class="block">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/1200px-Download_on_the_App_Store_Badge.svg.png" alt="App Store" class="h-10">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-200 mt-8 pt-8 text-center text-gray-500">
+            <p>All rights reserved@jadoo.co</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
+
+</body>
+</html>
